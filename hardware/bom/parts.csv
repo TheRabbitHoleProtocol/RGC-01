@@ -1,0 +1,9 @@
+item_id,component,manufacturer,model_part_number,specifications,quantity,source,source_url,datasheet_url,acquisition_status,availability_location,condition,unit_cost,currency,estimated_total,price_checked_date,alternatives,compatibility,component_revision,notes
+BOM-001,Primary Linux platform,,,TBD,,TBD,,,Candidate,,,,,,,SBC or mini PC,TBD,,No selection
+BOM-002,Display,,,TBD,,TBD,,,Candidate,,,,,,,Seven-segment or OLED or LCD,TBD,,No selection
+BOM-003,Controls,,,TBD,,TBD,,,Candidate,,,,,,,Mechanical switches or guarded toggles or encoders,TBD,,No selection
+BOM-004,Enclosure material,,,TBD,,TBD,,,Candidate,,,,,,,Filament or sheet material,TBD,,Printer constraints unknown
+BOM-005,Radio module,,,TBD,,TBD,,,Candidate,,,,,,,915 MHz LoRa board or SDR,TBD,,Future workstream
+BOM-006,Power system,,,TBD,,TBD,,,Candidate,,,,,,,USB-C or regulated supply or protected battery,TBD,,Future workstream
+BOM-007,Indicators,,,TBD,,TBD,,,Candidate,,,,,,,LEDs or annunciators or buzzer,TBD,,Future workstream
+BOM-008,Fasteners and wiring,,,TBD,,TBD,,,Candidate,,,,,,,Inserts or connectors or standoffs,TBD,,No selection
